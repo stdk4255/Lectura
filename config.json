@@ -1,0 +1,9 @@
+{
+  "github": {
+    "repo_url": "",
+    "branch": "main",
+    "token": ""
+  },
+  "gdrive": { "enabled": false },
+  "dropbox": { "enabled": false, "token": "" }
+}
